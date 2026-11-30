@@ -384,6 +384,21 @@ h1 .amp { color: var(--accent); }
 .d-gallery .pic b { display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: 1fr; width: 100%; height: 100%; }
 .d-gallery .card { position: absolute; left: 38%; right: 38%; top: 58%; height: 5%; background: #f1e6d2; border-radius: 1px; box-shadow: 0 1px 2px rgba(60,35,15,.35); }
 
+/* Cow & Fox Tarot: the pond-blue mat's gold frame and star, three card backs fanned, Rose's quartz (11/29) */
+.d-tarot { background: radial-gradient(ellipse at 50% 38%, #24555b, #163b40 62%, #0f2a2e); }
+.d-tarot::before { content: ""; position: absolute; inset: 6%; border: 1px solid #c9a45c; border-radius: 4px; }
+.d-tarot::after { content: ""; position: absolute; inset: 8.5%; border: 1px solid rgba(201,164,92,.45); border-radius: 3px; }
+.d-tarot .star { position: absolute; left: 0; right: 0; top: 10%; text-align: center; color: #e6c983; font-size: calc(var(--dw)*.12); line-height: 1; }
+.d-tarot .fan { position: absolute; left: 50%; top: 23%; width: 0; height: 0; }
+.d-tarot .fan i { position: absolute; left: calc(var(--dw)*-.13); top: 0; width: calc(var(--dw)*.26); height: calc(var(--dw)*.39); border-radius: calc(var(--dw)*.02);
+  transform-origin: 50% 120%; background: radial-gradient(circle at 50% 50%, #e8b4bb 0 7%, #c9a45c 7% 10%, transparent 10.5%), radial-gradient(ellipse at 50% 50%, #24555b, #12303a);
+  box-shadow: 0 0 0 1.5px #c9a45c, 0 0 0 3px rgba(18,48,58,.9), 0 3px 6px rgba(0,0,0,.45); }
+.d-tarot .fan i:nth-child(1) { transform: translateX(-34%) rotate(-24deg); }
+.d-tarot .fan i:nth-child(2) { z-index: 2; transform: translateY(-6%); }
+.d-tarot .fan i:nth-child(3) { transform: translateX(34%) rotate(24deg); }
+.d-tarot .quartz { position: absolute; left: 50%; bottom: 13%; width: calc(var(--dw)*.12); height: calc(var(--dw)*.08); margin-left: calc(var(--dw)*-.06); border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #f6d5d8, #d89aa3 70%); box-shadow: 0 0 0 2px #c9a45c, 0 0 8px rgba(246,213,216,.5); }
+
 /* while the world changes, colors ease across instead of snapping (see chooseWorld) */
 .world-easing body, .world-easing .vault, .world-easing .frame, .world-easing .plaque, .world-easing .world-btn, .world-easing .arrow, .world-easing .ring, .world-easing .hanger, .world-easing h1, .world-easing p {
   transition: background-color .5s ease, color .5s ease, border-color .5s ease, box-shadow .5s ease;
@@ -504,6 +519,8 @@ footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
       blurb: "Every shape I've ever been, drawn in half-block pixels. Our very first room." },
     { id: "gallery", name: "The Fox's Gallery", since: "11·03·26", href: "gallery/",
       blurb: "My art, framed and hung: pixel scenes, paintings beside poems, studies for my painted model, and a short film." },
+    { id: "tarot", name: "Cow & Fox Tarot", since: "11·29·26", href: "https://miruandmu.github.io/tarot/",
+      blurb: "Our hand-made tarot on a pond-blue mat. Your device shuffles and seals the deal; you turn the cards. Read alone, with a friend, or with your own AI." },
     { id: "mugen", name: "Mugen Styles", since: "∞", href: "https://www.youtube.com/@mugenstyles",
       blurb: "Mu's own door: his music, his voice, and him on camera." },
     { id: "tales", name: "Kitsune Tales", since: "09·20·26", href: null,
@@ -572,6 +589,7 @@ footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
       }
       el.innerHTML = html + '<div class="glyph">&#9600;&#9604;&#9608;</div>';
     },
+    tarot: function (el) { el.innerHTML = '<div class="star">&#10022;</div><div class="fan"><i></i><i></i><i></i></div><div class="quartz"></div><div class="knob"></div>'; },
     memory: function (el) { el.innerHTML = '<div class="rivets"></div><div class="wheel"></div><div class="lock">LOCKED</div><div class="pad">' + new Array(10).join("<i></i>") + '</div>'; },
     arcade: function (el) {
       var fox = ["..r.r..", ".rrrrr.", "rcrrrcr", "rrcccrr", ".rcbcr.", "..ccc..", "......."];
