@@ -675,8 +675,8 @@ footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: cen
     var it = items[i];
     document.getElementById("wn").textContent = it.p.title;
     document.getElementById("wc").textContent = (i + 1) + " of " + items.length + " · " + ROOMS.filter(function (x) { return x.id === room; })[0].name;
-    document.getElementById("prev").disabled = i === 0;
-    document.getElementById("next").disabled = i === items.length - 1;
+    document.getElementById("prev").disabled = items.length < 2;
+    document.getElementById("next").disabled = items.length < 2;
     settleSoon();
   }
   // GIFs start once the wall has come to rest in front of a piece, and stop as soon as it moves on
@@ -705,9 +705,13 @@ footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: cen
   wall.addEventListener("pointerdown", stopAiming);
 
   function goTo(i) {
-    i = clamp(i, 0, items.length - 1);
-    if (!reduce) { aiming = i; aimUntil = performance.now() + 1200; }
-    wall.scrollTo({ left: centerLeft(i), behavior: reduce ? "auto" : "smooth" });
+    // each room is a loop (Mu, 12/04): back from the first piece lands on the last, and on past the last returns to the first.
+    // The wrap jumps straight there instead of gliding past every piece in between.
+    var n = items.length, wrap = false;
+    if (i < 0) { i = n - 1; wrap = true; } else if (i > n - 1) { i = 0; wrap = true; }
+    var smooth = !reduce && !wrap;
+    if (smooth) { aiming = i; aimUntil = performance.now() + 1200; } else { aiming = null; }
+    wall.scrollTo({ left: centerLeft(i), behavior: smooth ? "smooth" : "auto" });
     if (i !== cur) setCurrent(i);
   }
   document.getElementById("prev").addEventListener("click", function () { goTo(cur - 1); });
