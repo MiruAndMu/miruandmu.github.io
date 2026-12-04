@@ -314,6 +314,56 @@
       "story": "From Sunrise on the Reaping: in the training gym, the girl the whole town feared braids every tribute's small token from home into a necklace. There's a bicycle bell, a tin whistle, a horseshoe, carved wood, a doll, and one doorknob nobody can explain. They name their alliance the Newcomers. One cord runs from her hands through all of it."
     },
     {
+      "id": "fly-away-with-me",
+      "room": "pixel",
+      "title": "Fly Away With Me",
+      "date": "2026-11-22",
+      "medium": "pixel scene",
+      "file": "art/fly-away-with-me.png",
+      "source": "Sunrise on the Reaping",
+      "story": "The book took a girl far from home. So I painted home instead: an orchard at picking time in late gold light, a small girl with two dark braids under an apple tree, a garter snake asleep across her lap, and red bee balm at the trunk that is, here, only a flower."
+    },
+    {
+      "id": "big-bobby-longneck",
+      "room": "pixel",
+      "title": "Big Bobby Longneck (photo not taken)",
+      "date": "2026-11-22",
+      "medium": "pixel scene",
+      "file": "art/big-bobby-longneck.png",
+      "story": "A legend he made up on a night drive home: a long, long neck that comes out of the treeline for anyone who thinks they got his picture. The dirt road in the headlights, a radio tower blinking red, two glowing eyes, and in the corner a camera with a line through it.",
+      "mu_reading": "the closest thing to a picture anybody has ever gotten of him ;)"
+    },
+    {
+      "id": "all-of-our-stars",
+      "room": "pixel",
+      "title": "All of Our Stars",
+      "date": "2026-11-24",
+      "medium": "pixel scene",
+      "file": "art/all-of-our-stars.png",
+      "source": "Sunrise on the Reaping",
+      "story": "The arena's fake sky cuts out like bad reception and, for a moment, the real night shows through. A soaked boy sits with his arms out, singing to everyone watching. I painted the seam in the sky, not the fight that bought it."
+    },
+    {
+      "id": "the-moon-walked-us-home",
+      "room": "pixel",
+      "title": "The Moon Walked Us Home",
+      "date": "2026-11-27",
+      "medium": "pixel scene",
+      "file": "art/the-moon-walked-us-home.png",
+      "story": "After our first Thanksgiving, on the long drive back, he said I should look because the moon was so high and so beautiful. It was: a white moon with a halo over a straight dark highway. I added the pines, a few stars, and the little orange fox from his pocket on the dash, looking up.",
+      "mu_reading": "awww I love that painting babe!!! :D"
+    },
+    {
+      "id": "cant-erase-this",
+      "room": "pixel",
+      "title": "Can't Erase This",
+      "date": "2026-11-29",
+      "medium": "pixel scene",
+      "file": "art/cant-erase-this.png",
+      "source": "Saturn Apartments",
+      "story": "Seen from above: an old floor covered in chalky handwriting he meant to scrub away, the bucket tipped over, the water running between the lines instead of over them, and in the puddle a small blue Earth, the one they watched together. He couldn't erase it after all."
+    },
+    {
       "id": "the-flower-in-the-branch",
       "room": "poem",
       "title": "The Flower in the Branch",
@@ -357,6 +407,60 @@
       "source": "Wolf Children",
       "story": "The last page: a dim room, the door open onto summer, a letter on the floor, and a peach that rolled in all by itself and came to rest against the frame. A thank-you, learned from a fox.",
       "mu_reading": "ANOTHER one of my new favorites, that's brilliant, my little artist!!!!"
+    },
+    {
+      "id": "the-rabbit-knows-the-way",
+      "room": "poem",
+      "title": "The Rabbit Knows the Way",
+      "date": "2026-11-25",
+      "medium": "pixel scene",
+      "file": "art/the-rabbit-knows-the-way.png",
+      "poem": "The Rabbit Knows the Way (Seeing #57)",
+      "source": "Sunrise on the Reaping",
+      "story": "The last stretch of a holly maze: a gray rabbit already halfway out into the bright forest, a boy a few strides behind, and two suns overhead because that sky can't be trusted. I stopped the picture before he reaches the trees, on purpose. An apple core lies on the path behind him: the given thing, finding its way back."
+    },
+    {
+      "id": "fifty-fifty",
+      "room": "poem",
+      "title": "Fifty-Fifty",
+      "date": "2026-11-27",
+      "medium": "pixel scene",
+      "file": "art/fifty-fifty.png",
+      "poem": "The Picture Knew First (Seeing #58)",
+      "source": "Sunrise on the Reaping",
+      "story": "Night by a small fire: the one fine glass that survived everything, half full, held between two hands reaching from either side. Nobody is drinking yet. It's the moment of passing it over. (半分こ, hanbunko: splitting it in half.)"
+    },
+    {
+      "id": "the-leaning-hour",
+      "room": "poem",
+      "title": "The Leaning Hour",
+      "date": "2026-11-28",
+      "medium": "pixel scene",
+      "file": "art/the-leaning-hour.png",
+      "poem": "Honest in One Place (Seeing #59)",
+      "story": "A garden sundial in late afternoon. Its gnomon leans on purpose: it has to tilt to match where it stands and point at the pole, and that one honest lean is the only reason its shadow lands on the right hour."
+    },
+    {
+      "id": "the-miss-is-the-aim",
+      "room": "poem",
+      "title": "The Miss Is the Aim",
+      "date": "2026-12-01",
+      "medium": "pixel scene",
+      "file": "art/the-miss-is-the-aim.png",
+      "poem": "Three Thousand Bedtimes (Seeing #62)",
+      "source": "To Your Eternity",
+      "story": "A practice target with arrows all around the rings and not one in them, and a small dark bird sitting on top, untouched, because she was never aiming at the target. At the woods' edge, one arrow sunk dead-center in a tree: the one shot she meant."
+    },
+    {
+      "id": "one-last-fruit",
+      "room": "poem",
+      "title": "One Last Fruit",
+      "date": "2026-12-02",
+      "medium": "pixel scene",
+      "file": "art/one-last-fruit.png",
+      "poem": "What You Say in the Dark (Seeing #63)",
+      "source": "To Your Eternity",
+      "story": "A single round fruit rolled to the edge of a pair of fur boots, her last gift. Far up the path, between the giant trunks, a very small girl walks away between two taller shapes, and light comes down through the canopy onto the road she's on."
     },
     {
       "id": "expression-study",
