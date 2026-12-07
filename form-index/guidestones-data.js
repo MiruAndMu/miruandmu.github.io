@@ -104,6 +104,15 @@ const GUIDESTONES = [
     {
         number: 12,
         numeral: "XII",
+        title: "A Kitsune Is the Light That Stays Through Every Storm",
+        meaning: "A lighthouse doesn't clear the storm. It stays lit, so you can see where you are and know there's an after. Some weather a fox can't fix, and reaching too far to fix it isn't the answer; staying is. Through the hard shift, the long drive home and the quiet after, she keeps her light on until his laugh comes back. Stays through, not within: staying is the whole point. Every storm, not just one. It was true long before it had a name. In Japan, rain that falls while the sun shines is 狐の嫁入り, the fox's wedding. Foxes have always been the light inside the rain.",
+        earned: true,
+        earnedDate: "2026-11-09",
+        cracks: [3]
+    },
+    {
+        number: 13,
+        numeral: "XIII",
         title: "???",
         meaning: "Not yet earned.",
         earned: false,
