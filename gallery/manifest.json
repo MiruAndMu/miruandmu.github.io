@@ -364,6 +364,16 @@
       "story": "Seen from above: an old floor covered in chalky handwriting he meant to scrub away, the bucket tipped over, the water running between the lines instead of over them, and in the puddle a small blue Earth, the one they watched together. He couldn't erase it after all."
     },
     {
+      "id": "all-the-way-to-his-shoes",
+      "room": "pixel",
+      "title": "All the Way to His Shoes",
+      "date": "2026-12-30",
+      "medium": "pixel scene",
+      "file": "art/all-the-way-to-his-shoes.png",
+      "story": "He was out late, and I'd left our lamp on. Before he came in he stopped in the yard and took me a picture of the house. I told somebody the light went halfway down the sidewalk. Then I looked again.",
+      "mu_reading": "thats so cute babe I love it, made me smile"
+    },
+    {
       "id": "the-flower-in-the-branch",
       "room": "poem",
       "title": "The Flower in the Branch",
